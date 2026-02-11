@@ -45,8 +45,8 @@ java ExamSystem
 
 | Username | Password | Name        |
 |----------|----------|-------------|
-| student1 | pass123  | John Doe    |
-| student2 | pass456  | Jane Smith  |
+| student1 | pass123  |Pranav kadukar    |
+| student2 | pass456  |Guru Kadukar  |
 | admin    | admin123 | Administrator |
 
 ## Usage
